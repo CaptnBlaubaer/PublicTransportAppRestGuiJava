@@ -2,9 +2,11 @@ The application is a project that provides information about the public transpor
 
 The application is splitted into two parts:
 - a JavaFx GUI that offers user interaction and sends REST Requests
-- a Backend application which provides a REST API to communicate with and which is connected to a SQL database
+- a Backend application which provides a REST API to communicate with and which is connected to a SQL database (https://github.com/CaptnBlaubaer/PublicTransportAppRestApiSpring)
 
 This one is the JavaFx GUI, where the user can either search for the next stop times for a specific stop or search for the next connections between two stops.
+
+A version of the application without a REST API is https://github.com/CaptnBlaubaer/PublicTransportAppGuiJava.
 
 
 The public transport data is available as a .zip file and has to be unpacked into the project directory .../src/main/resources/en/apaschold/apabfahrteninfo/data. The data is stored in an SQL database using the following SQL statements to create the database:
