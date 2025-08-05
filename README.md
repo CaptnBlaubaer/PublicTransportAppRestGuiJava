@@ -6,7 +6,8 @@ The application is splitted into two parts:
 
 This one is the JavaFx GUI, where the user can either search for the next stop times for a specific stop or search for the next connections between two stops.
 
-The data is available on ... as a .zip file and has to be unpacked into the project directory .../src/main/resources/en/apaschold/apabfahrteninfo/data. The data is stored in an SQL database using the following SQL statements to create the database:
+
+The public transport data is available as a .zip file and has to be unpacked into the project directory .../src/main/resources/en/apaschold/apabfahrteninfo/data. The data is stored in an SQL database using the following SQL statements to create the database:
 
 CREATE TABLE agencies ( agency_id varchar(6) PRIMARY KEY, agency_name text NOT NULL, agency_url text NOT NULL, agency_timezone text NOT NULL, agency_phone text NOT NULL, agency_language text NOT NULL, agency_fare_url text NOT NULL )
 
